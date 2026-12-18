@@ -2,7 +2,7 @@
    전략: 정적 자산 프리캐시 + 네트워크 우선(문서), 캐시 우선(자산) */
 /* §17-1 — 도구 고유 접두어. 종전 `k !== CACHE` 필터는 같은 origin 의 39종 캐시를 전부 지웠다 */
 const PREFIX = 'manmin-hub-';
-const CACHE = 'manmin-hub-v1.2.234';   /* 2026-12-18 · 31 → 27 열관류율 받기 정정 · 매뉴얼 2종 · 홈피 v4.17 기록(§25-6-219) */
+const CACHE = 'manmin-hub-v1.2.235';   /* 2026-12-18 · 27 참조표 외부부하 적용 정정 v6.1.16 · 6.1.17 · 매뉴얼 · 홈피 v4.18 기록(§25-6-220) */
 const ASSETS = [
   './', './index.html', './repo-audit.html', './wap-registry.html',
   './law-review.html', './404.html',
